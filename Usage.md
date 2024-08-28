@@ -21,4 +21,30 @@ Administrators should access the `<app_path>/admin/` (where `<app_path>` is the 
 | Debug Mode? | Whether debug-level logging should be enabled for connections using this platform | No | No |
 
 ### Adding/Editing LTI 1.3 Apps
+If LTI 1.3 is selected as the LTI version, the key and secret fields are hidden and replaced with the following:
 
+![admin2](https://github.com/user-attachments/assets/98408d57-eb9b-4075-8b80-5c3fdab94a3e)
+
+| Name | Description | Required? | Default Value |
+|------|-------------|-----------|---------------|
+| Platform ID | The platform's Platform ID | No| None |
+| Client ID | The platform's Client ID | No | None |
+| Deployment ID| The platform's Deployment ID | No | None |
+| Authorization server ID | The platform's ID to use when making requests to its Authorization server | No | None |
+| Authentication URL | The platform's Authentication request endpoint | No | None |
+| Access token URL | The platform's Access Token service endpoint | No | None |
+| Public key | The platform's public key in PEM format | No | None |
+| JSON webkey URL (jku) | The platform's endpoint for retrieving its public keys | No | None |
+
+These values should be provided by the platform. Note that:
+
+1. A Platform ID, Client ID and a Deployment ID must all be specified
+2. The Authorization server ID will default to the Access token URL is left blank
+3. Only one or other of the JSON webkey URL and the public key is needed; it is not necessary to specify both (use whichever is provided by the platform)
+4. A platform may be defined with both LTi 1.0/1.1/1.2 credentials and values for supporting LTI 1.3; the tool will then accept requests using any version of LTI
+
+For a platform to be marked as available it must be both enabled and the current time must fall between any enable from/until dates specified. If a platform is not available, its row in the table will be displayed with a grey background. The version column is completed with data provided by an LTI launch request; the tool consumer GUID is displayed when placing the mouse over the value.
+
+A new platform can be added by entering its details in the form provided at the bottom of the page. An existing platform definition can be edited by clicking on the edit icon in the Options column of the table. This will add its details in the table at the bottom of the page; click on the Update platform button to save any changes, or click on Cancel to clear the form. Click on the delete icon in the Options column to delete an existing platforms definition.
+
+The launch URL (`<app_path>/connect.php`), consumer key and secret should be communicated by a secure means to the administrator of the VLE for which they were created so that they can be used to add the Rating application to their system.
