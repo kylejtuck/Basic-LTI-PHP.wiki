@@ -18,3 +18,6 @@ The following database configuration settings may be specified in the _config.ph
 * `DB_TABLENAME_PREFIX` - an optional prefix to insert before each table name
 
 (The DB_USERNAME and DB_PASSWORD settings should be left empty for an SQLite database connection.)
+
+## Restrict access
+The admin directory is used to manage access to the application; on a production server, therefore, steps should be taken to prevent unauthorised access to this directory. For example, on an Apache web server a _.htaccess_ file with an associated user password file could be used.
