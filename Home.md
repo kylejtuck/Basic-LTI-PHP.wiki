@@ -7,4 +7,3 @@
 * [Usage](https://github.com/celtic-project/Rating-PHP/wiki/Usage)
     - Manage tool consumers
     - Dynamic Registration
-* [Version history](https://github.com/celtic-project/Rating-PHP/wiki/Version-history)
