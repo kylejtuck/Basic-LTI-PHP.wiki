@@ -1,4 +1,4 @@
-* [System requirements](https://github.com/celtic-project/Rating-PHP/wiki/System-requirements)
+* [System requirements](https://github.com/kylejtuck/Basic-LTI-PHP/wiki/System-Requirements)
 * [Installation](https://github.com/celtic-project/Rating-PHP/wiki/Installation)
     - PHP source files
     - Database tables
