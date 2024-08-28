@@ -56,5 +56,4 @@ The registration URL (`<app_path>/connect.php`) can be used in Moodle 3.10+ or C
 | Name | Description | Example | Default Value |
 |------|-------------|-----------|---------------|
 | AUTO_ENABLE | When `true` newly registered platforms will be automatically enabled | true | false |
-
 | ENABLE_FOR_DAYS | When the auto-enabling option is being used, this option can be used to set the number of days for which the platform will be enabled | 7 | NA |
