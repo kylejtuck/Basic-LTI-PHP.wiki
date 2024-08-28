@@ -27,7 +27,7 @@ If LTI 1.3 is selected as the LTI version, the key and secret fields are hidden 
 
 | Name | Description | Required? | Default Value |
 |------|-------------|-----------|---------------|
-| Platform ID | The platform's Platform ID | No| None |
+| Platform ID | The platform's Platform ID | No | None |
 | Client ID | The platform's Client ID | No | None |
 | Deployment ID| The platform's Deployment ID | No | None |
 | Authorization server ID | The platform's ID to use when making requests to its Authorization server | No | None |
@@ -48,3 +48,13 @@ For a platform to be marked as available it must be both enabled and the current
 A new platform can be added by entering its details in the form provided at the bottom of the page. An existing platform definition can be edited by clicking on the edit icon in the Options column of the table. This will add its details in the table at the bottom of the page; click on the Update platform button to save any changes, or click on Cancel to clear the form. Click on the delete icon in the Options column to delete an existing platforms definition.
 
 The launch URL (`<app_path>/connect.php`), consumer key and secret should be communicated by a secure means to the administrator of the VLE for which they were created so that they can be used to add the Rating application to their system.
+
+## Dynamic Registration
+
+The registration URL (`<app_path>/connect.php`) can be used in Moodle 3.10+ or Canvas to initiate a dynamic registration of the tool with the platform. This will automatically share the tool's LTI 1.3 details with the platform and add a platform definition to the tool. By default the new platform will not be enabled, but the following settings can be used to alter that:
+
+| Name | Description | Example | Default Value |
+|------|-------------|-----------|---------------|
+| AUTO_ENABLE | When `true` newly registered platforms will be automatically enabled | true | false |
+
+| ENABLE_FOR_DAYS | When the auto-enabling option is being used, this option can be used to set the number of days for which the platform will be enabled | 7 | NA |
