@@ -4,6 +4,6 @@
     - Database tables
     - Configuration
     - Restrict access
-* [Usage](https://github.com/celtic-project/Rating-PHP/wiki/Usage)
+* [Usage](https://github.com/kylejtuck/Basic-LTI-PHP/wiki/Usage)
     - Manage tool consumers
     - Dynamic Registration
